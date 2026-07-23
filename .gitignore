@@ -1,0 +1,19 @@
+# Go
+*.exe
+*.test
+*.out
+vendor/
+
+# Node / TypeScript
+node_modules/
+dist/
+build/
+.env
+
+# MocOS
+.DS_Store
+*.swp
+
+# VS Code
+.vscode/
+*.code-workspace
